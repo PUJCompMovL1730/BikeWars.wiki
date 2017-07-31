@@ -15,20 +15,20 @@
 
 * David Pedraza  //Cambiar imagen y semestre
 
-    <img src="http://pngimages.net/sites/default/files/guest-png-image-54762.png" 
+    <img src="http://i.imgur.com/gmlMHTs.jpg" 
          alt="David Pedraza" width="200" height="200" />
 
-    Estudiante Ingeniería de Sistemas, xxx˚ Semestre, Pontificia Universidad Javeriana.
+    Estudiante Ingeniería de Sistemas, 10˚ Semestre, Pontificia Universidad Javeriana.
 
 * Jairo Vanegas  //Cambiar imagen y semestre
 
-    <img src="http://pngimages.net/sites/default/files/guest-png-image-54762.png" 
+    <img src="http://i.imgur.com/vwju8nb.jpg" 
          alt="Jairo Vanegas" width="200" height="200" />
 
-    Estudiante Ingeniería de Sistemas, xxx˚ Semestre, Pontificia Universidad Javeriana.
+    Estudiante Ingeniería de Sistemas, ˚ Semestre, Pontificia Universidad Javeriana.
 
 
 ### Entregables
 
-* [Diagrama de Casos de Uso](https://drive.google.com/open?id=0B9fccasrRKCMaURFc1F4RG16WE0). 
-* [Diagrama de Clases](https://drive.google.com/open?id=0B9fccasrRKCMaURFc1F4RG16WE0).
+* [Diagrama de Casos de Uso](https://drive.google.com/open?id=0B9fccasrRKCMZm42RldaMnV6QkU). 
+* [Diagrama de Clases](https://drive.google.com/open?id=0B9fccasrRKCMMTZ0QzdwdjRUbVk).
