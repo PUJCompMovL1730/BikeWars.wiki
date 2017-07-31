@@ -3,6 +3,8 @@
 ## **BikeWars** 
 
 **Bienvenido a la wiki de BikeWars!** 🚲⚔️📱
+<img src="http://i.imgur.com/EANK8kI.png" 
+         alt="Sebastian Mesa" width="50" height="100" />
 
 ### Integrantes
 
