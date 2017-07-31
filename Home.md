@@ -13,14 +13,14 @@
 
     Estudiante Ingeniería de Sistemas, 9˚ Semestre, Pontificia Universidad Javeriana.
 
-* David Pedraza  //Cambiar imagen y semestre
+* David Pedraza 
 
     <img src="http://i.imgur.com/gmlMHTs.jpg" 
          alt="David Pedraza" width="200" height="200" />
 
     Estudiante Ingeniería de Sistemas, 10˚ Semestre, Pontificia Universidad Javeriana.
 
-* Jairo Vanegas  //Cambiar imagen y semestre
+* Jairo Vanegas 
 
     <img src="http://i.imgur.com/vwju8nb.jpg" 
          alt="Jairo Vanegas" width="200" height="200" />
