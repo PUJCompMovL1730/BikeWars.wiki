@@ -32,6 +32,3 @@
 
 * [Diagrama de Casos de Uso](https://drive.google.com/open?id=0B9fccasrRKCMaURFc1F4RG16WE0). 
 * [Diagrama de Clases](https://drive.google.com/open?id=0B9fccasrRKCMaURFc1F4RG16WE0).
-
-***
-                                            CompuMovil-Epic Coding-2017
