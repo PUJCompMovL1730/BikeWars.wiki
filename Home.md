@@ -2,7 +2,7 @@
 # _**Epic Coding**_ 
 ## **BikeWars** 
 
-**Bienvenido a la wiki de BikeWars!**
+**Bienvenido a la wiki de BikeWars!** 🚲⚔️📱
 
 ### Integrantes
 
