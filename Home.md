@@ -35,3 +35,4 @@
 
 * [Diagrama de Casos de Uso](https://drive.google.com/open?id=0B9fccasrRKCMZm42RldaMnV6QkU). 
 * [Diagrama de Clases](https://drive.google.com/open?id=0B9fccasrRKCMMTZ0QzdwdjRUbVk).
+* [Presentación Canvas](hhttps://drive.google.com/open?id=0ByqdDt9k-yLRRV9qdFc2cTFBcnM).
