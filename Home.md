@@ -1,8 +1,15 @@
-Welcome to the BikeWars wiki!
 
-#NOMBRE DEL GRUPO
-##NOMBRE DEL PROYECTO
+# _**//NOMBRE DEL GRUPO**_ 
+## **BikeWars** 
 
-Integrantes, foto, mini biografía
+**Bienvenido a la wiki de BikeWars!**
+
+### Integrantes
+* Sebastian Mesa
+![Sebastian Mesa](https://ibb.co/hdNeEk)
+* David Pedraza
+* Jairo Vanegas
+
+, foto, mini biografía
 
 Entregables 
