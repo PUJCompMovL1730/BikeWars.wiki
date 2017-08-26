@@ -14,21 +14,25 @@
     <img src="https://image.ibb.co/c1azEk/IMG_4716.jpg" 
          alt="Sebastian Mesa" width="150" height="200" />
 
-    Estudiante Ingeniería de Sistemas, 9˚ Semestre, Pontificia Universidad Javeriana.
+    Estudiante Ingeniería de Sistemas, Pontificia Universidad Javeriana.
 
 * David Pedraza 
 
     <img src="http://i.imgur.com/gmlMHTs.jpg" 
          alt="David Pedraza" width="200" height="200" />
 
-    Estudiante Ingeniería de Sistemas, 10˚ Semestre, Pontificia Universidad Javeriana.
+    Estudiante Ingeniería de Sistemas, Pontificia Universidad Javeriana.
 
 * Jairo Vanegas 
 
     <img src="http://i.imgur.com/vwju8nb.jpg" 
          alt="Jairo Vanegas" width="200" height="200" />
 
-    Estudiante Ingeniería de Sistemas, ˚ Semestre, Pontificia Universidad Javeriana.
+    Estudiante Ingeniería de Sistemas, Pontificia Universidad Javeriana.
+
+* Daniela Colmenares
+
+    Estudiante Ingeniería de Sistemas, Pontificia Universidad Javeriana.
 
 
 ### Entregables
@@ -40,4 +44,3 @@
 ### MockUps App
 
 * [MockUp Navegación](https://drive.google.com/open?id=0B9fccasrRKCMVE96bF9vWG5BQVU)
-
