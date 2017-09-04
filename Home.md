@@ -38,9 +38,9 @@
 ### Entregables
 
 * [Diagrama de Casos de Uso](https://bitbucket.org/bikewars/documentacion/downloads/CU%20Bike%20Wars.png). 
-* [Diagrama de Clases](https://drive.google.com/open?id=0B9fccasrRKCMMTZ0QzdwdjRUbVk).
+* [Diagrama de Clases](https://bitbucket.org/bikewars/documentacion/downloads/diagramaClasesCM.png).
 * [Presentación Canvas](https://drive.google.com/open?id=0ByqdDt9k-yLRRV9qdFc2cTFBcnM).
 
 ### MockUps App
 
-* [MockUp Navegación](https://drive.google.com/open?id=0B9fccasrRKCMVE96bF9vWG5BQVU)
+* [MockUp Navegación](https://bitbucket.org/bikewars/documentacion/downloads/BW%20-%20Diagrama%20de%20Navegación%20-%20MockUps.png)
