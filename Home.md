@@ -39,7 +39,7 @@
 
 * [Diagrama de Casos de Uso](https://bitbucket.org/bikewars/documentacion/downloads/CU%20Bike%20Wars.png). 
 * [Diagrama de Clases](https://bitbucket.org/bikewars/documentacion/downloads/BiciWar.png).
-* [Presentación Entrega 2](https://bitbucket.org/bikewars/documentacion/downloads/EPIC%20CODING.pptx).
+* [Presentación Entrega 2](https://bitbucket.org/bikewars/documentacion/downloads/EPIC.pptx).
 
 ### MockUps App
 
