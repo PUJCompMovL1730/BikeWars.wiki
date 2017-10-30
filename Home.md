@@ -38,8 +38,8 @@
 ### Entregables
 
 * [Diagrama de Casos de Uso](https://bitbucket.org/bikewars/documentacion/downloads/CU%20Bike%20Wars.png). 
-* [Diagrama de Clases](https://bitbucket.org/bikewars/documentacion/downloads/diagramaClasesCM.png).
-* [Presentación Canvas](https://drive.google.com/open?id=0ByqdDt9k-yLRRV9qdFc2cTFBcnM).
+* [Diagrama de Clases](https://bitbucket.org/bikewars/documentacion/downloads/BiciWar.png).
+* [Presentación Entrega 2](https://bitbucket.org/bikewars/documentacion/downloads/EPIC%20CODING.pptx).
 
 ### MockUps App
 
