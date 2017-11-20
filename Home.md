@@ -41,6 +41,7 @@
 * [Diagrama de Clases](https://bitbucket.org/bikewars/documentacion/downloads/BiciWar.png).
 * [Presentación Entrega 2](https://bitbucket.org/bikewars/documentacion/downloads/EPIC.pptx).
 * [Carreras](https://bitbucket.org/bikewars/documentacion/downloads/COMPONENTE%20DE%20CARRERAS.docx).
+* [Presentación final proyecto](https://bitbucket.org/bikewars/documentacion/downloads/BikeWars.pdf).
 
 ### MockUps App
 
